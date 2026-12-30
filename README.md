@@ -235,5 +235,6 @@ MIT — see [`LICENSE`](LICENSE). Build one, remix it, sell your own version, ma
 # The End
 I hope this was a fun project and you got through with ease. If you're having difficulties at any point, please reach out. You can join my [Discord Server](https://glnnk.art/discord) for support. 
 I'd also love to see your creations! Tag me on Instagram or send me a photo to add here.
-Check out my other stuff on [YouTube](https://glnnk.art/youtube) or [Instagram](https://instagram.com/glnnk.art).
-You can [Buy me a coffee](https://www.paypal.com/paypalme/finnglink) if you've found my work helpful :)
+Check out all my stuff on [YouTube](https://glnnk.art) or [Instagram](https://www.instagram.com/glnnk.art).
+You can [Buy me a coffee](https://www.paypal.com/paypalme/finnkullrich) if you've found my work helpful :)
+
